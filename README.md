@@ -1,4 +1,4 @@
-# Machine Learning-Based Prediction of Novel Oxide Compounds
+# Machine Learning for Materials Discovery: Predicting Oxide Bandgaps from Chemical Composition
 
 ## Project Overview
 
