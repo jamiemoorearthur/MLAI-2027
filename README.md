@@ -104,6 +104,12 @@ Beyond developing predictive models, this project is an opportunity to build pra
 | **Task 3c – Hybrid LR–RF system** | **Not started** | The hybrid model has not been implemented. The planned approach is to train LR as the baseline, fit a Random Forest regressor to the LR residuals, and add the predicted residuals to the LR output. |
 | **Task 4 – Model comparison and conclusions** | Pending | A complete comparison requires results from LR, NN, and hybrid LR–RF. Accuracy, generalisation, and transparency will be assessed once all three approaches have been evaluated. |
 
+### Current evaluation and group problem-solving
+
+The team is currently evaluating the model's performance and working collaboratively to investigate areas for improvement. At the current stage, the training-data evaluation reports an **R² score of 0.23 (23%)**, meaning the model currently explains approximately 23% of the variance in the training target values.
+
+This is a preliminary result from the model currently being evaluated, not a final performance figure. The group is reviewing the modelling approach, investigating potential causes of the current result, and identifying improvements together. Performance will need to be reassessed after further model development and checked against the validation and held-out test datasets before drawing conclusions about generalisation.
+
 ### Work completed so far
 
 - Prepared and stored the group B materials feature dataset.
@@ -159,6 +165,6 @@ The final models will be evaluated using the same training, validation, and test
 - **MAE:** measures average absolute prediction error.
 - **R²:** measures the proportion of target variance explained.
 
-The comparison will consider predictive accuracy on unseen materials, generalisation capability, model transparency, and the effect of model complexity and regularisation. No final comparative conclusion is claimed yet because the hybrid model and consolidated evaluation are outstanding.
+The comparison will consider predictive accuracy on unseen materials, generalisation capability, model transparency, and the effect of model complexity and regularisation. The current preliminary training evaluation reports **R² = 0.23 (23%)**; this result is being investigated collaboratively by the group and must not be treated as the final validation or test performance. No final comparative conclusion is claimed yet because the hybrid model and consolidated evaluation are outstanding.
 
 **Final status summary:** Task 1 dataset and Task 2 PCA outputs are available; LR and initial NN experiments are in progress; hybrid LR–RF has not started; Task 4 is pending.
