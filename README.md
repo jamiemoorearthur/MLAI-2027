@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project explores the application of **Machine Learning (ML) and Data Science to materials discovery**, focusing on predicting and identifying potentially promising oxide compounds from chemical data.
+This project explores the application of **Machine Learning (ML) and AI to materials discovery**, focusing on predicting and identifying potentially promising oxide compounds from chemical data.
 
 Using a curated dataset of **2,000 compounds selected from a larger collection of approximately 580,000 molecules**, the project investigates how data-driven techniques can help uncover patterns in chemical properties and support the discovery of novel materials.
 
