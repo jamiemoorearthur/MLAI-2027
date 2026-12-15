@@ -6,7 +6,45 @@ This project explores the application of **Machine Learning (ML) and AI to mater
 
 Using a curated dataset of **2,000 compounds selected from a larger collection of approximately 580,000 molecules**, the project investigates how data-driven techniques can help uncover patterns in chemical properties and support the discovery of novel materials.
 
-The aim is to develop an end-to-end machine learning workflow, from data preprocessing and exploratory analysis to model development, evaluation, and interpretation.
+The project follows an end-to-end machine learning pipeline, connecting materials data preparation with predictive modelling, model evaluation, and materials discovery:
+
+```text
+Materials Dataset
+(oxide compounds and composition descriptors)
+        |
+        v
+Data Loading, Cleaning & Preprocessing
+        |
+        v
+Exploratory Data Analysis (EDA)
+        |
+        v
+Feature Analysis & PCA
+        |
+        v
+Train / Validation / Test Split
+        |
+        v
+Machine Learning Model Development
+  |          |             |
+  v          v             v
+Linear     Neural       Hybrid LR–RF
+Regression  Network     Residual Model
+        |
+        v
+Model Evaluation & Comparison
+       RMSE | MAE | R²
+        |
+        v
+Model Interpretation
+        |
+        v
+Materials Discovery
+Identify and investigate oxide compounds
+with promising predicted bandgap properties
+```
+
+The pipeline links the scientific objective—predicting oxide bandgaps from chemical composition—to a structured modelling and evaluation process. The evaluation stage uses RMSE, MAE, and R² to assess prediction error and explanatory performance before interpreting model predictions in the context of materials discovery.
 
 ## Team
 
@@ -29,14 +67,16 @@ The aim is to develop an end-to-end machine learning workflow, from data preproc
 
 ## Tech Stack & Tools
 
-| Technology | Application |
+| Technology / Method | Application |
 |---|---|
-| Python | Core programming and model development |
-| Pandas | Data manipulation and preprocessing |
-| NumPy | Numerical computing and array operations |
-| Scikit-learn | Machine learning, model trainingand evaluation |
-| Matplotlib | Data visualisation |
-| Tensor-flow | Neural networks training|
+| **Python** | Core programming language for the end-to-end machine learning workflow |
+| **Pandas** | Dataset loading, data manipulation, cleaning, and preprocessing |
+| **NumPy** | Numerical computing and array operations |
+| **Scikit-learn** | Preprocessing, dimensionality reduction, regression algorithms, model training, and evaluation |
+| **Machine Learning Algorithms** | Linear Regression, Polynomial Regression, Ridge Regression (L2), Multilayer Perceptron (MLP), Random Forest, and hybrid LR–RF residual learning |
+| **PCA** | Dimensionality reduction and feature analysis across composition-based descriptors |
+| **Matplotlib** | Exploratory data analysis, feature visualisation, and model-performance analysis |
+| **TensorFlow** | Neural-network development and experimentation |
 
 ## Key Learning Outcomes
 
