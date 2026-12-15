@@ -50,12 +50,12 @@ The pipeline links the scientific objective predicting oxide bandgaps from chemi
 
 | Name | Role |
 |---|---|
-|Jamie Moore-Arthur|Team member task 3 and 4|
-| Samuel Marriage | Team member task 2: PCA selection & task 3 |
-| Mariam Ajala | Team member double checking the code & Report write up |
-| Michael Bolarinwa | Team member task 2 and task 3 |
-| Tomachi Egereonu | Team member task 3 & Report write-up |
-| Chinecherem John-Mark Obiajulu| Team member Report write up
+|Jamie Moore-Arthur|Team member Task 3 & Task 4|
+| Samuel Marriage | Team member Task 2 & Task 3|
+| Mariam Ajala | Team member Code Verification & Report Write Up|
+| Michael Bolarinwa | Team member Task 2 & Task 3|
+| Tomachi Egereonu | Team member Task 3 & Report Write Up|
+| Chinecherem John-Mark Obiajulu| Team member Report Write Up|
 
 ## Objectives
 
