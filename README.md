@@ -44,7 +44,7 @@ Identify and investigate oxide compounds
 with promising predicted bandgap properties
 ```
 
-The pipeline links the scientific objective predicting oxide bandgaps from chemical composition—to a structured modelling and evaluation process. The evaluation stage uses RMSE, MAE, and R² to assess prediction error and explanatory performance before interpreting model predictions in the context of materials discovery.
+The pipeline links the scientific objective predicting oxide bandgaps from chemical composition to a structured modelling and evaluation process. The evaluation stage uses RMSE, MAE, and R² to assess prediction error and explanatory performance before interpreting model predictions in the context of materials discovery.
 
 ## Team
 
